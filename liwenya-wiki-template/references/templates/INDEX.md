@@ -1,16 +1,17 @@
 # wiki_dump/templates 镜像
 
-- 同步时间：2026-12-07 14:48 UTC
+- 同步时间：2026-12-08 15:14 UTC
 - 上游：https://github.com/GardenEric260122/lwy_wiki（main）
-- 上游 commit：f35802a24e4df82f4292059c3bb02fc8d78845d7
+- 上游 commit：eb56bcea899f733ea52c64dd219861b4b4db7007
 - 路径：wiki_dump/templates
-- 同步文件：26 个（黑名单排除 92 个）
+- 同步文件：27 个（黑名单排除 92 个）
 - 策略：黑名单（见 scripts/exclude_templates.txt，可自行增删）
 
 ## 同步文件
 
 - 114514研究所导航.wiki
 - Character.wiki
+- Concept.wiki
 - Event.wiki
 - GalleryCard.wiki
 - Institutions.wiki
