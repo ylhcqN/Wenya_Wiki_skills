@@ -1,6 +1,6 @@
 # wiki_dump/templates 镜像
 
-- 同步时间：2026-12-08 15:14 UTC
+- 同步时间：2026-12-09 17:42 UTC
 - 上游：https://github.com/GardenEric260122/lwy_wiki（main）
 - 上游 commit：eb56bcea899f733ea52c64dd219861b4b4db7007
 - 路径：wiki_dump/templates
