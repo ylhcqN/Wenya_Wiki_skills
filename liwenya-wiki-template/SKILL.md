@@ -5,7 +5,8 @@ description: 文亚宇宙世界观 Wiki 模板使用指导。提供 Character（
 
 # 文亚宇宙世界观 Wiki 模板使用指导
 
-> **权威数据源（只读）**：本指导以本地 `lwy_wiki/wiki_dump/` 为准——`articles/`（**224 篇**文章）、`templates/`（**118 个**模板）、`categories.txt`（**47 个**分类）。不要修改数据源，仅作对齐参考。
+> **权威数据源（只读）**：本指导以本地 `lwy_wiki/wiki_dump/` 为准——`articles/`（**238 篇**文章）、`templates/`（**118 个**模板）、`categories.txt`（**47 个**分类）。不要修改数据源，仅作对齐参考。
+> **实体名册**：人物／学校／组织／理论·概念·事件／重定向别名的全量硬编码清单见 `skill://liwenya-universe` 文末「硬编码实体注册表」节；写条目前先查该表，避免自造人物或红链。
 > **本地模板镜像**：`references/templates/` 为从上游 `GardenEric260122/lwy_wiki` 经 **GitHub Actions CI 每日北京时间 12:00 自动同步**的**精选子集**（黑名单 `scripts/exclude_templates.txt` 过滤通用杂项模板，清单见 `INDEX.md`），并非 118 个模板的全量复制。所有模板参数以镜像内 `.wiki` 源码为准，本文表格仅为快速参考，两者不一致时以镜像为准。
 > **本次核对（2026-10-31）**：5 个信息框模板（Character / Institutions / Theory / Event，及 Concept 缺源码）已逐文件比对本地 `wiki_dump/templates`，确认与本地**完全一致（0 差异）**。
 > 模板示例页见 `wiki_dump/articles/`（人物模板示例、机构模板示例、理论信息框模板）。
