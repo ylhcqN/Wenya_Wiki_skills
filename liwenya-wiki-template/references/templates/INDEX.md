@@ -1,8 +1,8 @@
 # wiki_dump/templates 镜像
 
-- 同步时间：2026-12-18 10:23 UTC
+- 同步时间：2026-12-19 09:54 UTC
 - 上游：https://github.com/GardenEric260122/lwy_wiki（main）
-- 上游 commit：eb56bcea899f733ea52c64dd219861b4b4db7007
+- 上游 commit：677ea8c39e2df68e46274fe18a7bdcde14133ad9
 - 路径：wiki_dump/templates
 - 同步文件：27 个（黑名单排除 92 个）
 - 策略：黑名单（见 scripts/exclude_templates.txt，可自行增删）
