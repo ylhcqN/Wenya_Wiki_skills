@@ -2,7 +2,7 @@
 
 > Ai agent技能包：基于李文亚宇宙 Wiki 镜像的世界观设定、角色扮演与 Wiki 编辑指导。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ---
 
@@ -91,7 +91,7 @@ cp -r liwenya-wiki-template/ <SKILLS_DIR>/
 ```
 Wenya_Wiki_skills/
 ├── README.md
-├── LICENSE                     # MIT License
+├── LICENSE                     # MITNC-1.0 (MIT + NO CLAUDE)
 ├── liwenya-universe/
 │   └── SKILL.md               # 世界观技能定义（456 行）
 └── liwenya-wiki-template/
@@ -136,7 +136,13 @@ Wenya_Wiki_skills/
 
 ## 许可证
 
-本项目采用 [MIT License](LICENSE) 许可证。
+本项目采用 **MITNC-1.0（MIT + NO CLAUDE License）**，见根目录 [`LICENSE`](LICENSE)；SPDX 标识为 `LicenseRef-MITNC-1.0`。许可原文来自 https://github.com/the-shop/mitnc ，版权行已改为本项目作者。
+
+MITNC-1.0 在标准 MIT 条款基础上增加排除条款：排除 Anthropic, PBC 及其关联方、代表其行事的人员，以及其运营的爬虫、训练与评测流水线、模型与产品（含 Claude、Claude Code 等）获得任何权利，并保留文本与数据挖掘权（EU DSM 指令 4(3) 条）。对其他所有人仍是宽松的 MIT 条款：可自由复制、修改、合并、发布、分发、再许可与销售。
+
+> 注意：因含针对特定主体的限制，MITNC-1.0 不是 OSI 开源许可，也不是 FSF 自由软件，GitHub 会显示为 `Other` / 自定义许可（source-available 而非 open source）。
+
+Wiki 条目内容本身仍遵循 CC-BY-SA 协议，与本仓库代码的 MITNC-1.0 许可相互独立。
 ---
 
 ## 致谢
